@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Simple car + lightning bolt icon -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M34,60 L38,48 Q40,44 45,44 L63,44 Q68,44 70,48 L74,60 Q78,61 78,65 L78,70 Q78,72 76,72 L73,72 Q73,76 69,76 Q65,76 65,72 L43,72 Q43,76 39,76 Q35,76 35,72 L32,72 Q30,72 30,70 L30,65 Q30,61 34,60 Z M40,59 L68,59 L65,49 Q64,47 62,47 L46,47 Q44,47 43,49 Z" />
+    <path android:fillColor="#4FC3F7"
+        android:pathData="M56,26 L46,40 L53,40 L50,52 L61,36 L54,36 Z" />
+</vector>
