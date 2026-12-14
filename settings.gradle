@@ -7,3 +7,4 @@ dependencyResolutionManagement {
 }
 rootProject.name = "EVHC Customer"
 include ':app'
+project(':app').projectDir = file('EVHCApp/app')
